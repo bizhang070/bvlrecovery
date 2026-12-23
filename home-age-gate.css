@@ -1,0 +1,19 @@
+/* 独立首页组件，所有规则限制在专用类内；不改变正文和SEO结构。 */
+html.home-age-locked,html.home-age-locked body{overflow:hidden!important;overscroll-behavior:none}
+.home-age-overlay{--age-bg:#fff;--age-text:#1a1a1a;--age-muted:#666;--age-accent:#ffe111;--age-button-text:#111;position:fixed;inset:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;overflow:auto;padding:24px 16px;background:rgba(0,0,0,.76);box-sizing:border-box;color:var(--age-text);font:16px/1.8 "Microsoft YaHei",system-ui,sans-serif;isolation:isolate}
+.home-age-overlay[data-age-theme="light"]{--age-accent:#1a6dff;--age-button-text:#fff}
+.home-age-overlay[data-age-theme="blue"]{--age-bg:#1b1f27;--age-text:#edf1f8;--age-muted:#b5bfd0;--age-accent:#8dbaff}
+.home-age-overlay[data-age-theme="mint"]{--age-bg:#18202c;--age-text:#f0f5fb;--age-muted:#a8b8c8;--age-accent:#8fe6d7}
+.home-age-dialog{box-sizing:border-box;width:100%;max-width:504px;max-height:calc(100dvh - 48px);overflow:auto;padding:30px 24px;background:var(--age-bg);color:var(--age-text);border-radius:10px;box-shadow:0 12px 50px rgba(0,0,0,.35);text-align:center;outline:none}
+.home-age-icon{display:flex;align-items:center;justify-content:center;width:48px;height:48px;margin:0 auto 12px;border-radius:50%;background:var(--age-text);color:var(--age-bg);font-size:36px;font-weight:800;line-height:1}
+.home-age-dialog h2{margin:0 0 4px;font-size:22px;font-weight:700;line-height:1.5;color:var(--age-text)}
+.home-age-question{margin:0 0 20px;font-size:20px;font-weight:700;color:var(--age-text)}
+.home-age-dialog #home-age-description{margin:18px 0 22px;color:var(--age-muted);text-align:left;line-height:1.9;font-size:16px}
+.home-age-actions{display:flex;flex-direction:column;gap:16px}
+.home-age-actions button{box-sizing:border-box;display:block;width:100%;min-height:56px;padding:12px 20px;border:1px solid var(--age-text);border-radius:999px;background:transparent;color:var(--age-text);font:700 19px/1.5 "Microsoft YaHei",system-ui,sans-serif;cursor:pointer;white-space:normal}
+.home-age-actions [data-age-accept]{background:var(--age-accent);border-color:var(--age-accent);color:var(--age-button-text)}
+.home-age-actions button:hover{filter:brightness(.94)}
+.home-age-actions button:focus-visible{outline:3px solid var(--age-accent);outline-offset:4px}
+.home-age-declined{background:#10151e}
+.home-age-declined .home-age-dialog #home-age-description{text-align:center;margin-bottom:0}
+@media(max-width:480px){.home-age-dialog{padding:26px 20px}.home-age-dialog h2{font-size:21px}.home-age-question{font-size:18px}.home-age-actions button{font-size:18px}.home-age-overlay{padding:16px}.home-age-dialog{max-height:calc(100dvh - 32px)}}
